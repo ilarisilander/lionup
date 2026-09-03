@@ -1,0 +1,4 @@
+SWEHOCKEY_URL = "https://stats.swehockey.se/"
+HOCKEYETTAN_SOUTH_OVERVIEW = f"{SWEHOCKEY_URL}ScheduleAndResults/Overview/18271"
+HOCKEYETTAN_SOUTH_GOALIES = f"{SWEHOCKEY_URL}Players/Statistics/LeadingGoaliesSVS/18271"
+HOCKEYETTAN_SOUTH_LIVE_GAMES = f"{SWEHOCKEY_URL}ScheduleAndResults/Live/18271"
